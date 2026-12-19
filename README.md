@@ -11,6 +11,7 @@ Head of Sales at Ohod Water Factory in Al Madinah Al Munawwarah, Saudi Arabia. 1
 - 📘 Facebook: [facebook.com/kareemkamal2022](https://www.facebook.com/kareemkamal2022)
 - 📸 Instagram: [@kareem_kamaleldin](https://www.instagram.com/kareem_kamaleldin/)
 - 🎵 TikTok: [@kareem_kamaleldin](https://www.tiktok.com/@kareem_kamaleldin)
+- 𝕏 X: [@Kareem_Kamaleld](https://x.com/Kareem_Kamaleld)
 - 💬 WhatsApp: [wa.me/966595946306](https://wa.me/966595946306)
 
 ## Core strengths
