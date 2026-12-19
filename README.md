@@ -1,16 +1,18 @@
-## Hi there 👋
+# Kareem Kamal Eldin
 
-<!--
-**kareemkamaleldin/kareemkamaleldin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Sales & Distribution Leader at Ohod Water | FMCG & Bottled Water | ex-Nestlé · Agthia**
 
-Here are some ideas to get you started:
+Head of Sales at Ohod Water Factory in Al Madinah Al Munawwarah, Saudi Arabia. 15+ years in bottled water and 20+ years of overall experience across sales, distribution, route-to-market design, and field team leadership.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect with me
+
+- 🌐 Website: [kareemkamaleldin.com](https://kareemkamaleldin.com)
+- 💼 LinkedIn: [linkedin.com/in/kareemkamaleldin](https://www.linkedin.com/in/kareemkamaleldin)
+- 📘 Facebook: [facebook.com/kareemkamal2022](https://www.facebook.com/kareemkamal2022)
+- 📸 Instagram: [@kareem_kamaleldin](https://www.instagram.com/kareem_kamaleldin/)
+- 🎵 TikTok: [@kareem_kamaleldin](https://www.tiktok.com/@kareem_kamaleldin)
+- 💬 WhatsApp: [wa.me/966595946306](https://wa.me/966595946306)
+
+## Core strengths
+
+Route Optimization · Distribution Management · Distribution Logistics · Territory & Coverage Planning · Distributor Management · Team Leadership · Sales Forecasting · KPI Management · Odoo · Microsoft Excel
